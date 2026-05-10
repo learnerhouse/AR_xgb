@@ -1,0 +1,11 @@
+[project]
+name = "autoresearch-xgb-multitask"
+version = "0.1.0"
+description = "Autonomous semi-supervised multi-task binary classification with XGBoost"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=2.2.0",
+    "pandas>=2.2.0",
+    "matplotlib>=3.8.0",
+    "xgboost>=2.1.0",
+]
